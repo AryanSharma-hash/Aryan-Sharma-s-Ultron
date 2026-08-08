@@ -1,6 +1,6 @@
 # BLUE EYE Orb UI
 
-An Iron Man–inspired holographic orb built with **Next.js**, **Three.js**, and **MediaPipe** hand tracking — control it with your bare hands through your webcam.
+An Iron Man–inspired holographic orb built with **Next.js**, **Three.js**, and **MediaPipe** hand tracking control it with your bare hands through your webcam.
 
 <!-- TODO: add your own demo screenshot/video/write-up links here -->
 
